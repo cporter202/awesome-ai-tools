@@ -63,6 +63,7 @@
 
 ## 📱 Content & Video
 
+- [StepIntoScene AI Video Trends](https://stepintoscene.com/hit-the-road-dude-private-property) - AI trend and meme video generator that inserts photos into viral social video templates.
 <table>
 <tr>
 <td width="50%" valign="top">
