@@ -99,6 +99,14 @@
   <p><strong>HeyGen</strong> for presenter-led, translated, or branded AI video.</p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+  <h3 align="center"><a href="https://live-face-swap.net/">Live Face Swap</a></h3>
+  <p align="center"><strong>Webcam effects · Video editing</strong></p>
+  <p>Preview camera framing in the browser, then apply a reference face or restyle a live feed. Uploaded video clips have a separate face-swap workflow.</p>
+  <p><strong>Why it stands out:</strong> Creators can check their framing with a free camera preview before signing in and spending credits on an AI session.</p>
+</td>
+</tr>
 </table>
 
 <p align="right"><a href="#awesome-ai-tools">Back to top ↑</a></p>
