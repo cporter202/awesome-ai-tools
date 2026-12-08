@@ -109,10 +109,7 @@
     <p align="center"><a href="https://www.getalphadrama.com/"><strong>Explore AlphaDrama →</strong></a></p>
     </td>
     </tr>
-    
-    
-    
-</table>
+    </table>
 
 <p align="right"><a href="#awesome-ai-tools">Back to top ↑</a></p>
 
