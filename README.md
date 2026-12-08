@@ -99,7 +99,17 @@
   <p><strong>HeyGen</strong> for presenter-led, translated, or branded AI video.</p>
 </td>
 </tr>
-</table>
+<tr>
+  <td width="50%" valign="top">
+    <h3 align="center"><a href="https://www.getalphadrama.com/">AlphaDrama</a></h3>
+    <p align="center"><a href="https://www.getalphadrama.com/"><img src="https://www.getalphadrama.com/landing/spectacle/keepers/watermarked/pilot-spectacle-waves.webp" alt="AlphaDrama interface" width="100%""></a></p>
+    <p align="center"><strong>AI short drama · Character lock · Product video ads</strong></p>
+    <p>Turns stories or novels into vertical 9:16 episodic short dramas with the same face, hairstyle and outfit locked across shots and episodes, or product photos into video ads. Starter $19/month with 9,000 credits; Seedance 2.5 30-second clips $2.50–$3.33.</p>
+    <p><strong>Why it stands out:</strong> It keeps one character identical across a whole series instead of regenerating a new face every shot, and shows the price before rendering.</p>
+    <p align="center"><a href="https://www.getalphadrama.com/"><strong>Explore AlphaDrama →</strong></a></p>
+    </td>
+    </tr>
+    </table>
 
 <p align="right"><a href="#awesome-ai-tools">Back to top ↑</a></p>
 
