@@ -218,6 +218,18 @@
   <p align="center"><a href="https://coreclaw.com?fpr=chris69&amp;fp_sid=aitools"><strong>Explore CoreClaw →</strong></a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+  <h3 align="center"><a href="https://remyndai.com">ReMynd</a></h3>
+  <p align="center"><a href="https://remyndai.com"><img src="https://raw.githubusercontent.com/move37-com/remynd-mcp/HEAD/icon.png" alt="ReMynd" width="100%"></a></p>
+  <p align="center"><strong>Screen history · Local transcription · MCP/CLI for AI agents</strong></p>
+  <p>Local photographic memory desktop app for macOS and Windows with searchable screen history and free MCP/CLI access for AI agents.</p>
+  <p><strong>Why it stands out:</strong> Claude Code, Codex, and other MCP clients can search what was on your screen, recent context, and local call transcripts.</p>
+  <p align="center"><a href="https://remyndai.com"><strong>Explore ReMynd →</strong></a></p>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 <p align="right"><a href="#awesome-ai-tools">Back to top ↑</a></p>
