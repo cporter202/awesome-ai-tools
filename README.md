@@ -179,6 +179,7 @@
 - **[JSON Schema Validate API](https://apimesa.com)** - Validate JSON data against a lightweight subset of JSON Schema including type, required, properties, arrays, enums, and ranges.
 - **[OpenAPI Validate API](https://apimesa.com)** - Validate core OpenAPI JSON structure and count paths and operations for agent/tool integration checks.
 - **[API Response Shape API](https://apimesa.com)** - Summarize JSON response structure into fields, paths, types, and an inferred schema for agents and docs.
+- **[SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp)** - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) that checks `robots.txt` across 16 AI crawlers, `llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key.
 ## 🔧 Automation & Data
 
 <table>
