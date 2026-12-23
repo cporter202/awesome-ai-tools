@@ -99,6 +99,22 @@
   <p><strong>HeyGen</strong> for presenter-led, translated, or branded AI video.</p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+  <h3 align="center"><a href="https://makeaivideo.ai">MakeAIVideo</a></h3>
+  <p align="center"><strong>Text-to-video · Image-to-video · Short-form</strong></p>
+  <p>Generates short-form AI videos from text prompts or still images across multiple video models in one browser workspace.</p>
+  <p><strong>Why it stands out:</strong> Fast multi-model AI video generation without juggling separate tools.</p>
+  <p align="center"><a href="https://makeaivideo.ai"><strong>Explore MakeAIVideo →</strong></a></p>
+</td>
+<td width="50%" valign="top">
+  <h3 align="center"><a href="https://posteverywhere.ai">PostEverywhere</a></h3>
+  <p align="center"><strong>Scheduling · Cross-posting · AI captions</strong></p>
+  <p>Schedules and publishes content across X, LinkedIn, Instagram, TikTok, YouTube, and Threads from a single calendar.</p>
+  <p><strong>Why it stands out:</strong> Cuts repetitive cross-platform publishing down to one workflow.</p>
+  <p align="center"><a href="https://posteverywhere.ai"><strong>Explore PostEverywhere →</strong></a></p>
+</td>
+</tr>
 </table>
 
 <p align="right"><a href="#awesome-ai-tools">Back to top ↑</a></p>
