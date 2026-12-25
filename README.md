@@ -179,6 +179,7 @@
 - **[JSON Schema Validate API](https://apimesa.com)** - Validate JSON data against a lightweight subset of JSON Schema including type, required, properties, arrays, enums, and ranges.
 - **[OpenAPI Validate API](https://apimesa.com)** - Validate core OpenAPI JSON structure and count paths and operations for agent/tool integration checks.
 - **[API Response Shape API](https://apimesa.com)** - Summarize JSON response structure into fields, paths, types, and an inferred schema for agents and docs.
+- [Sculta Studio](https://sculta.org/) - Browser-based pure-Rust WebAssembly 3D CAD workbench, free local STL/STEP/3MF/GLB exporter, and remote Streamable HTTP MCP server (`https://sculta.org/mcp`).
 ## 🔧 Automation & Data
 
 <table>
