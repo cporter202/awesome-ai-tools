@@ -227,6 +227,8 @@
 
 - **[Structured Extract API (small LLM)](https://apimesa.com)** - Pull structured data out of text using your own JSON schema — structured tasks on a small self-hosted model (Qwen3 1.7B). For heavyweight extraction from web…
 - **[Webpage to PDF API](https://apimesa.com)** - Render any public web page as a PDF — receipts, articles, reports, invoices. Results are cached for 24 hours.
+- [IPtorch](https://iptorch.com) - Mechanical prior-art patent search and element-by-element PDF/DOCX/XLSX claim charts across 6.2M US/EP patents, with a free no-key MCP server.
+
 ## 📈 Trading & Market Intelligence
 
 <table>
