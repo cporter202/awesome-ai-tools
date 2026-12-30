@@ -144,6 +144,17 @@
   <p>Use <strong>EverBee</strong> to validate demand, <strong>Printify</strong> to fulfill physical products, and <strong>Authflow</strong> to monetize AI-native services.</p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+  <h3 align="center"><a href="https://warerushai.com">WareRushAI</a></h3>
+  <p align="center"><strong>AI Photo Studio · AI Repricer · 0% GMV Commission</strong></p>
+  <p>All-in-one European e-commerce OS combining an AI Photo Studio, 18-language catalog translation, dynamic AI Repricer, and real-time multi-channel stock sync across 165+ Mirakl marketplaces and 30+ storefronts.</p>
+  <p><strong>Why it stands out:</strong> Unifies product photography, repricing, warehouse ops, and Official MCP agent automation with zero GMV commission markup.</p>
+  <p align="center"><a href="https://warerushai.com"><strong>Explore WareRushAI →</strong></a></p>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 <p align="right"><a href="#awesome-ai-tools">Back to top ↑</a></p>
