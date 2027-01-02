@@ -179,6 +179,7 @@
 - **[JSON Schema Validate API](https://apimesa.com)** - Validate JSON data against a lightweight subset of JSON Schema including type, required, properties, arrays, enums, and ranges.
 - **[OpenAPI Validate API](https://apimesa.com)** - Validate core OpenAPI JSON structure and count paths and operations for agent/tool integration checks.
 - **[API Response Shape API](https://apimesa.com)** - Summarize JSON response structure into fields, paths, types, and an inferred schema for agents and docs.
+- **[Verpeak](https://verpeak.com)** - AI search visibility & GEO platform with free 42-bot crawler (`robots.txt` + live WAF), `/llms.txt`, and JSON-LD checkers.
 ## 🔧 Automation & Data
 
 <table>
